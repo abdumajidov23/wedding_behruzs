@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="imgs/IMGbd.jpg" />
+  <title>Бехрузбек и Диёрахон</title>
+</head>
+
+<body>
+
+  <div class="language-selector">
+    <label id="languageLabel" style="margin-right: 10px; font-weight: bold;">Язык:</label>
+    <div id="selected-flag" class="flag">
+      <img src="imgs/rusInShot_20250806_173600644.png" alt="ru" />
+    </div>
+    <div id="flag-options" class="flag-options">
+      <img src="imgs/rusInShot_20250806_173600644.png" alt="Русский" onclick="changeLanguage('ru')" />
+      <img src="imgs/uzbekistan.png" alt="O‘zbek" onclick="changeLanguage('uz')" />
+      <img src="imgs/turkey.png" alt="Türkçe" onclick="changeLanguage('tr')" />
+      <img src="imgs/arabic.png" alt="العربية" onclick="changeLanguage('ar')" />
+    </div>
+  </div>
+
+  <div class="invitation">
+    <header>
+      <h1 class="bride-groom" id="brideGroomNames">
+        <span class="name">Бехрузбек</span>
+        <span class="name">и</span>
+        <span class="name">Диёрахон</span>
+      </h1>
+    </header>
+
+    <section class="content">
+      <p id="text1">Мы приглашаем вас на нашу свадьбу, чтобы разделить с нами самые прекрасные и счастливые моменты жизни!</p>
+      <p id="text2">Будем рады видеть вас на нашем торжестве!</p>
+    </section>
+
+    <section class="details">
+      <div class="date">
+        <h2 id="dateText">09 / 08 / 2025</h2>
+        <p id="timeText">ВРЕМЯ 18:00</p>
+      </div>
+      <div class="location">
+        <p><strong id="addressLabel">Адрес:</strong> <span id="addressText">Банкетный зал «Florensia»</span></p>
+        <p><strong id="landmarkLabel">Ориентир:</strong> <span id="landmarkText">перекрёсток «Чорсу»</span></p>
+        <a href="https://maps.app.goo.gl/D48BLJsrrX5zANpo9" target="_blank" class="map-button" id="mapBtn">Посмотреть адрес</a>
+      </div>
+    </section>
+
+    <div class="countdown">
+      <div id="days" class="time">00 <span>дней</span></div>
+      <div id="hours" class="time">00 <span>часов</span></div>
+      <div id="minutes" class="time">00 <span>минут</span></div>
+      <div id="seconds" class="time">00 <span>секунд</span></div>
+    </div>
+
+    <audio id="audioPlayer" loop>
+      <source src="audio/Gözlerinin_Buğusu_Toygar_Işıklı_Kara_Sevda_Dizi_Müzikleri.mp3" type="audio/mpeg" />
+    </audio>
+
+    <button id="playPauseBtn" onclick="togglePlayPause()">▶ Воспроизвести</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
